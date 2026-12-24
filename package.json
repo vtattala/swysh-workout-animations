@@ -1,0 +1,12 @@
+{
+  "name": "swysh-workout-animations",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "node scripts/prepare-athlete.mjs",
+    "test": "node scripts/verify-library.mjs",
+    "motion": "node scripts/check-motion.mjs && node scripts/check-surface.mjs && node scripts/check-contact.mjs && node scripts/check-extension.mjs",
+    "sample": "node scripts/studio.mjs spider flKneelOverhead flSidePlankElbow fly"
+  }
+}
