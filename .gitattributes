@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.mp4 binary -delta
+*.png binary -delta
+*.gz binary -delta
+athlete/* -text
